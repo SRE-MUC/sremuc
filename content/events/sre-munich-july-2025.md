@@ -47,7 +47,7 @@ Ingo Averdunk is proposing a local working group to draw parallels between other
 
 You can reach the speaker over on LinkedIn: [https://www.linkedin.com/in/ingoaverdunk/](https://www.linkedin.com/in/akskap/)
 
-Slides: [AWS Networking Costs](/slides/2025_07/workgroup.pdf)
+Slides: [Call for Workgroup: SRE and Emergency Services](/slides/2025_07/workgroup.pdf)
 
 ## Photos
 
