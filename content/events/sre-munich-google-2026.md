@@ -8,8 +8,6 @@ This time around we will be meeting at Google. Let's meet up, talk about reliabi
 Meetups are about engaging within the community, so we are looking to everyone to share ideas and learn to ultimately reduce the risk of disasters. You can reach the organizers at muc@sre.xyz (Ideas, Presentations, Comments).
 Please help to spread The Word! Feel free to share this event on social media using the #sremuc hashtag!
 
-**Please note: Google requires us to register all guests with their real name. Please have a valid ID card with you, so you can be let into the building. Make sure your Meetup account names match your ID. If you cannot attend, please be responsible and cancel your attendance to allow another person to attend.**
-
 ## Agenda
 
 * 6:30 pm Get together with food and drinks
